@@ -25,9 +25,9 @@ const jsonld = [
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: d.title,
-    description: d.description,
+    description: d.seoDescription ?? d.description,
     datePublished: d.pubDate.toISOString(),
-    dateModified: now,
+    dateModified: d.updatedDate ? d.updatedDate.toISOString() : now,
     inLanguage: 'fr-FR',
     author: {
       '@type': 'Person',
@@ -63,7 +63,8 @@ if (d.faq && d.faq.length > 0) {
 ---
 <BaseLayout
   title={d.title}
-  description={d.description}
+  seoTitle={d.seoTitle}
+  description={d.seoDescription ?? d.description}
   jsonld={jsonld}
   ogType="article"
   publishedTime={d.pubDate.toISOString()}

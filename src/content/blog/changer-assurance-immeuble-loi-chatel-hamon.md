@@ -1,7 +1,10 @@
 ---
 title: "Changer d'assurance immeuble : ce que disent vraiment les lois Chatel et Hamon"
+seoTitle: "Changer d'assurance immeuble : loi Chatel, Hamon, préavis"
 description: "La loi Hamon ne s'applique pas à la multirisque immeuble d'une copropriété. Voici les règles réelles de résiliation, les délais légaux et la procédure exacte pour changer d'assureur."
+seoDescription: "La loi Hamon ne s'applique pas à la multirisque d'une copropriété. Échéance, préavis, motifs hors échéance, étapes : préparez votre changement d'assureur."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Juridique"
 register: "juridique"
 faq:
@@ -11,9 +14,13 @@ faq:
     a: "L'article L113-15-1 du code des assurances impose à l'assureur de rappeler la date limite de résiliation au plus tard quinze jours avant celle-ci. Si l'avis arrive en retard ou n'arrive jamais, le souscripteur peut résilier à tout moment, sans pénalité, dans le délai de vingt jours suivant la réception de l'avis. Passé ce délai, la reconduction est acquise pour un an."
   - q: "Un sinistre coûteux peut-il servir de motif de résiliation ?"
     a: "Oui, dans les deux sens. L'assureur peut résilier après sinistre en respectant un préavis d'un mois. Le souscripteur peut faire de même dans le mois qui suit la notification par l'assureur d'une résiliation d'un autre contrat de l'assuré après sinistre. Une majoration tarifaire faisant suite à un sinistre ouvre également un droit de résiliation dans les trente jours de la connaissance de la hausse."
+  - q: "Quand et comment préparer la consultation avant l'échéance ?"
+    a: "Repérez d'abord la date d'échéance dans les conditions particulières, sans la confondre avec la date de prise d'effet. La procédure recommandée prévoit de consulter au moins trois mois avant cette échéance, avec un cahier des charges précis : surfaces, sinistralité des cinq dernières années et garanties."
 ---
 
 Changer d'assurance pour une copropriété n'a rien à voir avec changer d'assurance auto ou habitation. Le discours commercial des courtiers entretient parfois le flou en évoquant la "loi Hamon" comme un droit universel de résilier à tout moment après un an. La réalité juridique est bien différente pour un contrat multirisque immeuble souscrit par un syndicat des copropriétaires. Ce contrat reste soumis au régime traditionnel de la résiliation à échéance annuelle, encadré par l'article L113-12 du code des assurances, avec quelques portes de sortie spécifiques que ce guide détaille.
+
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> Pour changer l'assurance d'une copropriété, la loi Hamon ne permet pas au syndicat de résilier sa multirisque immeuble à tout moment. La règle de base est la résiliation à l'échéance annuelle, notifiée à l'assureur au moins deux mois avant, selon l'article L113-12 du code des assurances.</p></div>
 
 ## Pourquoi la loi Hamon ne s'applique pas à la multirisque immeuble
 
@@ -22,6 +29,8 @@ La loi Hamon du 17 mars 2014 a créé un droit de résiliation infra-annuelle po
 Or le contrat multirisque immeuble d'une copropriété est signé par le syndicat des copropriétaires, personne morale distincte des copropriétaires eux-mêmes. Le syndicat agit dans le cadre de la gestion d'un bien collectif, avec un budget voté en assemblée générale, un syndic professionnel ou bénévole, et un régime juridique proche de celui des sociétés. La jurisprudence et la doctrine considèrent que ce contrat relève d'une relation B2B, non protégée par le régime consumériste de la loi Hamon.
 
 La conséquence pratique est claire : un conseil syndical qui veut changer d'assureur en cours d'année, hors d'un motif spécifique, ne peut pas le faire. Il doit attendre l'échéance annuelle et respecter le préavis légal. Le même raisonnement vaut pour les monopropriétaires qui détiennent l'immeuble via une SCI de gestion, dès lors que la SCI agit à titre professionnel.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/assurance-immeuble-obligatoire-loi-alur/" style="text-decoration:underline">l'obligation d'assurance issue de la loi ALUR</a>.</p>
 
 ## La règle de base : résiliation à échéance avec préavis de deux mois
 
@@ -32,6 +41,8 @@ Pour un contrat qui court par exemple du 1er janvier au 31 décembre, la résili
 Ce préavis se justifie par la mécanique assurantielle. L'assureur a besoin de temps pour clore ses provisions techniques, faire redescendre l'affaire dans ses systèmes, éditer les documents de fin de contrat et, éventuellement, réengager la discussion commerciale. Le nouvel assureur, de son côté, a besoin d'un délai pour instruire le dossier, faire visiter l'immeuble si nécessaire et éditer les conditions particulières.
 
 En pratique, un conseil syndical prudent lance la démarche **trois à quatre mois avant l'échéance**. Ce délai permet de consulter deux à trois assureurs, de comparer les offres ligne à ligne, de faire valider le choix en réunion du conseil syndical, puis d'envoyer la résiliation dans les temps.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/indice-ffb-revision-cotisation-immeuble/" style="text-decoration:underline">pourquoi la cotisation change à la révision annuelle</a>.</p>
 
 ## Le rôle de la loi Chatel : le rappel à quinze jours
 
@@ -47,7 +58,7 @@ Si l'avis est envoyé tardivement mais dans la fenêtre des quinze jours restant
 
 Dans les deux cas, il appartient au souscripteur d'apporter la preuve que l'avis lui est parvenu hors délai. D'où l'importance de conserver systématiquement les enveloppes et de noter la date de réception dès l'ouverture du courrier.
 
-## Les motifs de résiliation hors échéance
+## Peut-on résilier l'assurance de l'immeuble avant l'échéance ?
 
 Le code des assurances prévoit plusieurs situations dans lesquelles le contrat peut être résilié en dehors de l'échéance annuelle, à l'initiative de l'assureur ou du souscripteur. Ces motifs concernent aussi les contrats de copropriété.
 
@@ -61,7 +72,7 @@ Le code des assurances prévoit plusieurs situations dans lesquelles le contrat 
 
 **La disparition du risque.** Démolition totale de l'immeuble, sinistre destruction totale suivi de non-reconstruction : le contrat s'éteint de plein droit puisqu'il n'y a plus rien à assurer.
 
-## La procédure recommandée en six étapes
+## Comment changer d'assureur en six étapes ?
 
 1. **Repérer la date d'échéance exacte** dans les conditions particulières, en distinguant la date de prise d'effet (souvent différente) et la date d'échéance principale.
 
@@ -74,6 +85,8 @@ Le code des assurances prévoit plusieurs situations dans lesquelles le contrat 
 5. **Envoyer la lettre de résiliation par recommandé avec accusé de réception**, au plus tard le jour du préavis, en indiquant la date d'effet souhaitée. Modèle minimal : identification du contrat, article visé (L113-12 pour l'échéance simple, L113-15-1 pour un motif Chatel, article correspondant pour un autre motif), date d'effet, signature du syndic ou du président du conseil syndical.
 
 6. **Souscrire le nouveau contrat avec effet au lendemain de la fin de l'ancien**, en veillant à ce qu'aucune journée ne reste à découvert. Un sinistre survenant dans l'intervalle serait totalement à la charge de la copropriété.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/checklist-ag-renouvellement-multirisque-immeuble/" style="text-decoration:underline">la checklist d'assemblée générale pour renouveler le contrat multirisque immeuble</a>.</p>
 
 ## L'essentiel à retenir
 

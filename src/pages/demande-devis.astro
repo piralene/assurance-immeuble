@@ -17,17 +17,20 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   <section class="section">
     <div class="container">
       <h2 class="sr-only">Formulaire de devis en 5 étapes</h2>
+      <!-- Formulaire envoyé au relais hébergé sur solutions-assurance.fr (décision de Fred, 29/10/2026) :
+           l'hébergement gratuit OVH n'envoie pas d'e-mail. POST HTML classique ; le relais journalise,
+           envoie par mail(), puis renvoie vers /merci. En cas de champ manquant il revient ici avec
+           ?erreur=1 (ou ?erreur=2 si l'envoi échoue). Source du relais : outils/formulaires-ovh-gratuit/relais/lead.php -->
+      <p id="form-erreur" class="form-erreur" role="alert" hidden></p>
       <form
         class="wizard"
         name="devis-immeuble"
         method="POST"
-        data-netlify="true"
-        netlify-honeypot="bot-field"
-        action="/merci"
+        action="https://tarif.solutions-assurance.fr/lead/lead.php"
         id="wizard-form"
       >
-        <input type="hidden" name="form-name" value="devis-immeuble" />
-        <p style="display:none;"><label>Ne pas remplir : <input name="bot-field" /></label></p>
+        <input type="hidden" name="site" value="assurance-immeuble.fr" />
+        <p style="display:none;" aria-hidden="true"><label>Ne pas remplir : <input name="site_web" tabindex="-1" autocomplete="off" /></label></p>
 
         <div class="wizard-progress">
           <div class="step current" data-step-bar="1"></div>
@@ -239,12 +242,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </div>
           <div class="wizard-actions">
             <button type="button" class="btn btn--ghost" data-prev><i class="ti ti-arrow-left"></i> Précédent</button>
+            <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAFvXuvhEOYn2_G6P" data-language="fr"></div>
             <button type="submit" class="btn btn--primary">Envoyer ma demande <i class="ti ti-send"></i></button>
           </div>
         </div>
       </form>
     </div>
   </section>
+
+  <style>
+    .form-erreur { background:#fde8e8; border:1px solid #f5b5b5; border-radius:8px; padding:12px 16px; color:#8a1f1f; margin-bottom:20px; }
+  </style>
 
   <script is:inline>
     (function() {
@@ -255,6 +264,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       const label = form.querySelector('[data-step-label]');
       let current = 1;
       const total = steps.length;
+
+      // Retour du relais avec une erreur : message au-dessus du formulaire.
+      const erreur = new URLSearchParams(location.search).get('erreur');
+      const zoneErreur = document.getElementById('form-erreur');
+      if (erreur && zoneErreur) {
+        zoneErreur.textContent = erreur === '3'
+          ? "La vérification anti-robots n'a pas abouti. Rechargez la page et renvoyez votre demande."
+          : erreur === '2'
+          ? "L'envoi a échoué de notre côté. Réessayez dans quelques minutes ou appelez-nous."
+          : 'Il manque une information obligatoire (type de bien, caractéristiques, adresse, coordonnées ou votre accord). Merci de reprendre le formulaire.';
+        zoneErreur.hidden = false;
+      }
 
       function show(n) {
         steps.forEach(s => s.classList.toggle('active', +s.dataset.step === n));

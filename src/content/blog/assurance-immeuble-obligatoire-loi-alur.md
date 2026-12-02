@@ -1,7 +1,10 @@
 ---
 title: "Assurance immeuble obligatoire : ce que dit vraiment la loi ALUR"
+seoTitle: "Assurance immeuble obligatoire : ce que dit la loi ALUR"
 description: "La loi ALUR a rendu l'assurance obligatoire pour toute copropriété et pour chaque copropriétaire. Voici ce que le texte impose vraiment, et les sanctions."
+seoDescription: "Assurance en copropriété et loi ALUR : qui doit assurer sa responsabilité civile, quel rôle pour le syndic et quels risques sans contrat. Faites le point."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Juridique"
 register: "juridique"
 faq:
@@ -11,6 +14,8 @@ faq:
     a: "La loi ne prévoit pas d'amende automatique. En revanche, en cas de sinistre, le copropriétaire non assuré supporte personnellement l'intégralité des sommes réclamées par les tiers ou par les autres copropriétaires. Le syndic peut également saisir le juge pour obtenir la souscription forcée d'un contrat, aux frais du copropriétaire défaillant."
   - q: "Le syndic doit-il contrôler chaque année l'assurance des copropriétaires ?"
     a: "La loi ne le lui impose pas formellement, mais la pratique et la jurisprudence tendent à considérer que la vérification annuelle des attestations fait partie de la diligence normale du syndic. Un syndic qui ne demande jamais ces documents peut voir sa propre responsabilité mise en cause si un sinistre survient et qu'un copropriétaire n'était pas couvert."
+  - q: "Je possède seulement une cave ou une place de parking : dois-je m'assurer ?"
+    a: "Oui, si ce lot se trouve dans un immeuble soumis au statut de la copropriété. L'obligation de responsabilité civile vise tous les copropriétaires, quelle que soit la taille du lot, sa nature ou son mode d'occupation. Un appartement, une cave, un parking ou un local commercial sont donc concernés."
 ---
 
 Depuis la loi ALUR du 24 mars 2014, l'assurance en copropriété n'est plus une simple précaution, c'est une obligation légale. Le texte a été présenté comme une avancée majeure pour la protection des immeubles collectifs, et pourtant, dix ans après, une part importante des copropriétés ignore encore la portée exacte de cette obligation. Beaucoup pensent qu'une multirisque immeuble au nom du syndicat suffit. D'autres imaginent que l'obligation ne pèse que sur le syndic. La réalité est plus fine, et surtout plus contraignante.
@@ -19,7 +24,9 @@ Le législateur a voulu répondre à un problème concret : un copropriétaire n
 
 Voici ce que dit vraiment le texte, qui est concerné, quelles sanctions s'appliquent, et comment le syndic doit s'organiser pour être en règle.
 
-## Ce que la loi ALUR a réellement changé
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> En copropriété, l'assurance de responsabilité civile est obligatoire. Depuis la loi ALUR du 24 mars 2014, l'article 9-1 de la loi de 1965 l'impose à chaque copropriétaire, occupant ou non. Le syndicat des copropriétaires doit également couvrir sa responsabilité civile. Le propriétaire unique d'un immeuble entier n'est pas visé par ce texte.</p></div>
+
+## Qu'est-ce que la loi ALUR a changé pour l'assurance ?
 
 La loi n° 2014-366 du 24 mars 2014, dite loi ALUR pour Accès au Logement et Urbanisme Rénové, a introduit dans la loi du 10 juillet 1965 un nouvel **article 9-1** rédigé en ces termes : « Chaque copropriétaire est tenu de s'assurer contre les risques de responsabilité civile dont il doit répondre en sa qualité soit de copropriétaire occupant, soit de copropriétaire non occupant. Le syndicat des copropriétaires est tenu de s'assurer contre les risques de responsabilité civile dont il doit répondre. »
 
@@ -31,7 +38,9 @@ La seconde pèse sur **chaque copropriétaire pris individuellement**. Qu'il occ
 
 Avant ALUR, seule la copropriété était en pratique assurée. Les copropriétaires bailleurs pouvaient parfaitement ne rien souscrire, laissant leur locataire seul garant. Depuis 2014, cette faille est fermée par le texte.
 
-## Qui exactement est visé par l'obligation
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/article-9-1-loi-1965-obligation-assurance-copropriete/" style="text-decoration:underline">le décryptage de l'obligation d'assurance en copropriété</a>.</p>
+
+## Qui doit s'assurer en responsabilité civile en copropriété ?
 
 La formulation de l'article 9-1 couvre un périmètre plus large qu'il n'y paraît.
 
@@ -42,6 +51,8 @@ Sont également visées les **SCI et personnes morales** propriétaires de lots.
 Le **syndicat des copropriétaires**, quant à lui, est représenté par le syndic qui souscrit le contrat multirisque immeuble pour le compte de tous. Le contrat de référence prévoit d'ailleurs que sont assurés le conseil syndical, l'ensemble des copropriétaires collectivement, et chacun d'entre eux individuellement.
 
 En revanche, la loi ALUR **ne s'applique pas au mono-propriétaire** d'un immeuble entier. Un investisseur qui détient un immeuble complet en pleine propriété n'est pas dans le champ de la loi de 1965, laquelle vise le régime de la copropriété. Il n'a donc pas d'obligation légale directe de s'assurer. Mais sa responsabilité civile de propriétaire d'immeuble reste entièrement engagée en cas de sinistre, ce qui rend l'assurance nécessaire dans les faits.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/assurance-pno-obligatoire-loi-alur/" style="text-decoration:underline">l'assurance PNO obligatoire pour le bailleur</a>.</p>
 
 ## Quelles sanctions en cas de défaut d'assurance
 
@@ -57,7 +68,7 @@ Les conséquences existent pourtant, et elles sont lourdes.
 
 Enfin, en matière de **copropriété bailleur**, le locataire lui-même dispose d'une action directe contre le propriétaire non assuré si un sinistre venant de l'immeuble lui cause préjudice. Le contentieux est alors traité au fond, sans le tampon protecteur d'un assureur.
 
-## Le rôle central du syndic dans la vérification
+## Attestations d'assurance : quel rôle pour le syndic ?
 
 L'article 9-1 ne charge pas formellement le syndic d'un contrôle annuel. La loi reste silencieuse sur les modalités concrètes de vérification. Mais la pratique et la jurisprudence ont convergé vers un standard clair : le syndic diligent demande chaque année, à l'occasion de la convocation de l'AG ou lors des appels de charges, une attestation d'assurance à chaque copropriétaire.
 
@@ -73,3 +84,5 @@ Le contrat multirisque immeuble prévoit d'ailleurs une **garantie de recours de
 - Le mono-propriétaire d'un immeuble entier n'est **pas visé** par le texte, mais reste exposé civilement.
 - **Aucune amende légale** n'est prévue, mais les conséquences financières et judiciaires d'un défaut sont importantes.
 - Le syndic doit collecter et conserver les **attestations d'assurance** de chaque copropriétaire.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/changer-assurance-immeuble-loi-chatel-hamon/" style="text-decoration:underline">les règles pour changer d'assurance immeuble</a>.</p>

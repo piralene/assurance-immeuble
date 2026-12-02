@@ -1,7 +1,10 @@
 ---
 title: "Immeuble mixte habitation / commerce : quelle assurance pour le rez-de-chaussée commercial"
+seoTitle: "Assurance immeuble mixte avec commerce : qui assure quoi ?"
 description: "Local commercial en rez-de-chaussée d'un immeuble d'habitation : quelles obligations pour le propriétaire, la copropriété et le commerçant, quels risques sont couverts, quelles activités sont refusées."
+seoDescription: "Immeuble mixte avec commerce en rez-de-chaussée : qui assure quoi, attestation du commerçant, activités refusées et surcoût. Lisez notre guide."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Guide pratique"
 register: "information"
 faq:
@@ -11,11 +14,17 @@ faq:
     a: "Les exclusions les plus fréquentes concernent les discothèques et bars de nuit, les casinos et salles de jeux, les sex-shops et clubs privés, les lieux de culte, les industries manufacturières lourdes, les stations-service et distributeurs de carburant, les ateliers de travail du bois avec machines fixes, et toute activité pyrotechnique ou de stockage d'explosifs. Chaque assureur publie sa propre liste dans les conditions générales."
   - q: "Le lot commercial fait-il grimper la cotisation multirisque immeuble ?"
     a: "Oui, généralement de 20 à 40 % par rapport à un immeuble d'habitation pure de taille équivalente. La majoration dépend de la nature de l'activité (un tabac-presse est plus risqué qu'un cabinet médical), de la surface occupée, des flux de clientèle et de la présence de matériel combustible ou de stocks inflammables."
+  - q: "En copropriété, que couvre la multirisque immeuble quand il y a un commerce ?"
+    a: "Dans un immeuble mixte en copropriété, la multirisque immeuble couvre les parties communes, et chaque lot a sa propre couverture. La situation diffère de la monopropriété, où un seul propriétaire loue à la fois les logements et le local commercial. Identifiez donc la structure juridique du bien avant de vérifier les assurances."
+  - q: "Comment décrire l'activité du commerce au moment du devis ?"
+    a: "Décrivez l'activité précisément, sans euphémisme, dans le questionnaire de risque. Un salon de coiffure et un salon qui propose aussi la vente de produits capillaires et des prestations d'esthétique ne sont pas tarifés de la même façon. La même précision vaut pour un restaurant, par exemple s'il cuisine au feu de bois."
 ---
 
 Il suffit d'un rez-de-chaussée occupé par une boulangerie, un pressing ou un cabinet médical pour que la question de l'assurance devienne beaucoup plus technique. L'immeuble mixte habitation / commerce est la configuration la plus fréquente en centre-ville français, mais c'est aussi celle qui génère le plus de malentendus entre propriétaires, syndics, commerçants et assureurs. Qui couvre quoi, qui vérifie qui, quelles activités sont acceptées, quel surcoût prévoir : voici ce que dit la pratique.
 
-## Deux configurations très différentes à ne pas confondre
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> L'assurance d'un immeuble mixte dépend de sa structure : monopropriété ou copropriété. Le monopropriétaire doit demander chaque année une attestation d'assurance à jour à son locataire commerçant. En copropriété, la multirisque immeuble couvre les parties communes et chaque lot dispose de sa propre couverture. Certaines activités sont refusées par les contrats standards.</p></div>
+
+## Monopropriété ou copropriété : qui assure l'immeuble mixte ?
 
 Tout commence par la structure juridique du bien. Un immeuble mixte peut appartenir à un seul propriétaire (monopropriété) qui loue à la fois des logements et un local commercial, ou être en copropriété avec un ou plusieurs lots commerciaux distincts des lots d'habitation. Les obligations d'assurance ne sont pas les mêmes.
 
@@ -23,7 +32,11 @@ Dans le cas du **monopropriétaire**, une seule police multirisque immeuble couv
 
 Dans le cas de la **copropriété avec lot commercial**, la multirisque immeuble couvre uniquement les parties communes et la responsabilité du syndicat. Chaque copropriétaire, résidentiel ou commercial, souscrit sa propre couverture. Le commerçant occupant du lot commercial est en pratique le plus souvent le locataire du propriétaire du lot, qui lui-même souscrit une PNO commerciale.
 
-## Ce que doit vérifier le monopropriétaire chaque année
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/article-9-1-loi-1965-obligation-assurance-copropriete/" style="text-decoration:underline">obligation d'assurance en copropriété</a>.</p>
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/assurance-pno-obligatoire-loi-alur/" style="text-decoration:underline">assurance PNO obligatoire depuis la loi ALUR</a>.</p>
+
+## Attestation du commerçant : que vérifier chaque année ?
 
 C'est le point le plus souvent négligé, et le plus coûteux en cas de sinistre. Le monopropriétaire qui loue un local commercial doit demander chaque année, à date anniversaire du bail, une attestation d'assurance à jour de son locataire commerçant. Cette attestation doit mentionner explicitement :
 
@@ -36,7 +49,7 @@ Sans cette attestation, l'assureur du bâtiment peut, en cas de sinistre dont l'
 
 Le bail commercial ANI standard prévoit cette vérification annuelle. La pratique recommande de bloquer un rappel automatique de calendrier, et de conserver les attestations reçues pendant toute la durée du bail plus dix ans.
 
-## Les activités refusées par les contrats multirisque immeuble standards
+## Quels commerces la multirisque immeuble standard refuse-t-elle ?
 
 Tous les commerces ne sont pas assurables dans une multirisque immeuble classique. Chaque compagnie publie sa liste d'activités exclues, appelée aussi liste noire ou liste des risques aggravés. On y retrouve systématiquement :
 
@@ -53,7 +66,7 @@ Si le local abrite l'une de ces activités, le contrat multirisque immeuble stan
 
 Deux activités souvent mal identifiées méritent une vigilance particulière : les **restaurants avec cuisine ouverte** (risque incendie friteuse et hotte, majoration systématique de 15 à 25 %) et les **pressings** utilisant du perchloroéthylène (risque pollution des sols, refus fréquent des assureurs standards depuis 2015).
 
-## Le surcoût d'un lot commercial dans un immeuble d'habitation
+## Local commercial dans l'immeuble : quel surcoût d'assurance ?
 
 Pour un immeuble de dix lots dont un lot commercial de 60 m² en rez-de-chaussée, la fourchette de cotisation multirisque immeuble se situe généralement entre 2 200 et 3 800 € par an, contre 1 500 à 2 400 € pour le même immeuble sans commerce. La majoration typique tourne autour de +20 à +40 %.
 
@@ -82,6 +95,8 @@ Les informations à fournir au devis sont :
 - **effectif salarié** sur site.
 
 Plus le questionnaire est précis, moins l'assureur applique de majoration forfaitaire de précaution. À l'inverse, une déclaration incomplète ou volontairement floue expose à une déchéance de garantie en cas de sinistre, en application de l'article L113-8 du Code des assurances.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/franchise-plafond-lci-contrat-immeuble/" style="text-decoration:underline">franchise, plafond et limite contractuelle d'indemnité du contrat immeuble</a>.</p>
 
 ## Trois recommandations pratiques
 

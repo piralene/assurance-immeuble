@@ -1,7 +1,10 @@
 ---
-title: "Valeur à neuf, valeur d'usage, valeur économique : quelle indemnisation ?"
+title: "Valeur à neuf, d'usage ou économique : quelle indemnisation pour un immeuble ?"
+seoTitle: "Valeur à neuf, d'usage ou économique : assurance immeuble"
 description: "Trois modes d'indemnisation coexistent dans les contrats multirisque immeuble. Comprendre la différence entre valeur à neuf, valeur d'usage et valeur économique évite les mauvaises surprises après sinistre."
+seoDescription: "Valeur à neuf, valeur d'usage ou valeur économique : voyez ce que chaque base change pour l'indemnité d'un immeuble sinistré, avant de choisir la vôtre."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Guide pratique"
 register: "information"
 faq:
@@ -11,11 +14,15 @@ faq:
     a: "Elle couvre le coût de reconstruction identique au jour du sinistre, mais dans la limite du capital assuré déclaré. Si le capital est sous-estimé, la règle proportionnelle s'applique et l'indemnité est réduite d'autant. La bonne pratique consiste à indexer le capital sur l'indice FFB et à le réévaluer tous les trois à cinq ans."
   - q: "Existe-t-il une majoration pour les biens classés ou inscrits ?"
     a: "Oui. La plupart des contrats multirisque immeuble type prévoient une majoration de 25% du capital pour les immeubles classés monument historique ou inscrits à l'inventaire supplémentaire. Cette majoration compense le surcoût des matériaux traditionnels et des interventions d'entreprises spécialisées imposées par les architectes des bâtiments de France."
+  - q: "Qui fixe la vétusté lorsque le contrat prévoit la valeur d'usage ?"
+    a: "Le coefficient de vétusté est fixé par l'expert d'assurance. Il tient compte de l'âge du bâtiment, de son état d'entretien, des matériaux et des équipements. Il reflète l'usure et l'obsolescence du bâti, puis il est déduit du coût de reconstruction au jour du sinistre."
 ---
 
 Après un incendie majeur ou un effondrement partiel, la question du montant de l'indemnité prend une importance considérable. Deux immeubles identiques, assurés chez deux compagnies différentes, peuvent recevoir des indemnités qui varient du simple au double, selon la **base d'indemnisation** retenue au contrat. Le sujet passe souvent inaperçu à la souscription, alors qu'il conditionne tout le reste. Trois modes coexistent dans les contrats multirisque immeuble type : la valeur à neuf, la valeur d'usage et la valeur économique. Aucun n'est intrinsèquement meilleur, chacun répond à une logique différente et se paie à un tarif différent.
 
-## Valeur à neuf : la reconstruction sans abattement
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> En assurance immeuble, la valeur à neuf se réfère au coût de reconstruction à l'identique au jour du sinistre, selon les conditions du contrat. La valeur d'usage déduit la vétusté du coût de reconstruction. La valeur économique part de la valeur vénale, terrain déduit. La base inscrite au contrat conditionne donc l'indemnité.</p></div>
+
+## Valeur à neuf : sur quelle base l'immeuble est-il indemnisé ?
 
 La **valeur à neuf** est la base la plus protectrice et la plus demandée en pratique. L'assureur s'engage à indemniser le coût de reconstruction à l'identique du bâtiment, au tarif du marché du bâtiment le jour du sinistre, sans déduire la vétusté. Un immeuble construit en 1935, sinistré en 2026, sera reconstruit avec des matériaux et des techniques actuels, mais dans les mêmes volumes, la même typologie et le même standing.
 
@@ -53,7 +60,7 @@ Immeuble collectif de 900 m², 12 lots, construit en 1960, en bon état, situé 
 
 L'écart entre valeur à neuf et valeur d'usage à 55% dépasse 1 100 000 € sur un même bâtiment. C'est l'ordre de grandeur qui décide de la reconstruction ou de la simple démolition après sinistre grave.
 
-## Cas particuliers et majorations
+## Quels immeubles demandent des dispositions spécifiques ?
 
 Plusieurs situations méritent des dispositions spécifiques à négocier lors de la souscription.
 
@@ -65,11 +72,13 @@ Les **immeubles mixtes habitation/commerce** exigent une vigilance particulière
 
 Enfin, les **frais annexes** obéissent à des plafonds spécifiques : démolition et déblais (5 à 10% du capital), honoraires d'architecte (5 à 12%), perte de loyers (12 à 36 mois), relogement des locataires (montant journalier plafonné). Vérifier ces sous-plafonds évite les mauvaises surprises.
 
-## Comment choisir sa base à la souscription
+## Comment choisir sa base d'indemnisation à la souscription ?
 
 Trois questions guident la décision. Premièrement, quel est le projet à long terme sur cet immeuble ? Conservation patrimoniale et location durable orientent vers la valeur à neuf. Détention transitoire avant cession peut tolérer la valeur économique. Deuxièmement, quelle est la capacité financière du propriétaire à compléter en cas de sinistre grave ? Un propriétaire sans réserve significative doit exclure la valeur d'usage. Troisièmement, quel est l'écart de cotisation réel entre les trois bases ? Les 15 à 25% de surcoût de la valeur à neuf représentent une prime d'assurance sur l'assurance elle-même, généralement rentable au regard du risque évité.
 
 Un bon courtier fait chiffrer les trois options en parallèle et présente les indemnités théoriques comparées. Refuser de le faire est un signal de qualité de conseil médiocre.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/franchise-plafond-lci-contrat-immeuble/" style="text-decoration:underline">franchise, plafond et limite contractuelle d'indemnité du contrat immeuble</a>.</p>
 
 ## L'essentiel à retenir
 

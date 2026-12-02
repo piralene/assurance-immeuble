@@ -1,7 +1,10 @@
 ---
 title: "Franchise, plafond, limite contractuelle : lire son contrat multirisque immeuble"
+seoTitle: "Franchise, plafond et LCI : contrat multirisque immeuble"
 description: "Franchise, plafond de garantie et limite contractuelle d'indemnité gouvernent le montant réel de votre indemnité. Décryptage de ces trois notions clés du contrat multirisque immeuble type."
+seoDescription: "Franchise, plafond de garantie et limite contractuelle d'indemnité : comprenez leur effet sur votre indemnité et relisez votre contrat avant un sinistre."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Guide pratique"
 register: "information"
 faq:
@@ -11,11 +14,15 @@ faq:
     a: "La Limite Contractuelle d'Indemnité est le plafond maximal que l'assureur versera pour un sinistre, tous chefs de préjudice confondus. Elle est plafonnée pour permettre à l'assureur de calibrer son risque et sa réassurance. Sur un immeuble à forte valeur, il faut vérifier que la LCI couvre la somme des différentes garanties potentiellement engagées : bâti + perte de loyers + relogement + honoraires."
   - q: "Franchise catastrophe naturelle : est-elle négociable ?"
     a: "Non. La franchise catnat est fixée par arrêté et s'applique de manière identique quel que soit l'assureur. Elle s'élève à 380 € pour les biens à usage d'habitation et 10% des dommages avec minimum 1 140 € pour les biens à usage professionnel, montants modulés selon l'exposition communale aux plans de prévention des risques."
+  - q: "Comment s'applique une franchise proportionnelle avec un minimum ?"
+    a: "La franchise proportionnelle se calcule en pourcentage du montant du sinistre. Lorsqu'un minimum est prévu, comparez les deux montants : si le résultat du pourcentage est inférieur au minimum, c'est le minimum qui reste à votre charge. S'il est supérieur, la franchise correspond au pourcentage. Vérifiez ces valeurs dans vos conditions particulières."
 ---
 
 Recevoir un chèque de 79 700 € sur un sinistre chiffré à 800 000 €, ce n'est pas une erreur de l'assureur. C'est l'application mécanique de trois notions qui gouvernent tout contrat multirisque immeuble type : la franchise, le plafond de garantie et la limite contractuelle d'indemnité. Ces mots figurent dans les conditions particulières remises à la souscription, mais ils sont rarement expliqués. Beaucoup de syndicats de copropriétaires découvrent leur portée réelle après un sinistre grave, quand le décompte d'indemnité tombe sur le bureau. Ce guide décrit ces trois notions avec des exemples chiffrés, pour permettre une lecture éclairée du contrat.
 
-## La franchise, part fixe à charge de l'assuré
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> Dans un contrat multirisque immeuble, la franchise est la part qui reste à la charge de l'assuré lors d'un sinistre. Le plafond de garantie fixe le maximum versé au titre d'une garantie précise. La limite contractuelle d'indemnité, ou LCI, plafonne le total versé pour un même sinistre, tous préjudices confondus.</p></div>
+
+## Franchise : quelle somme reste à votre charge ?
 
 La **franchise** est la somme qui reste systématiquement à la charge de l'assuré pour chaque sinistre. Elle joue à double titre : responsabiliser le souscripteur en le laissant supporter les petits dommages, et éviter à l'assureur la gestion de dossiers dont le coût administratif dépasserait l'indemnité. Elle se décline en plusieurs formes.
 
@@ -27,7 +34,9 @@ La **franchise absolue** est déduite dans tous les cas, indépendamment du mont
 
 Enfin, la **franchise légale catastrophe naturelle** est fixée par arrêté et échappe à toute négociation : 380 € pour l'habitation, 10% avec minimum 1 140 € pour le professionnel. Elle peut être majorée dans les communes non couvertes par un plan de prévention des risques quand plusieurs arrêtés catnat ont déjà été pris (2, 3, 4 majorations successives possibles).
 
-## Le plafond de garantie, limite par catégorie de risque
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/catastrophe-naturelle-copropriete-procedure/" style="text-decoration:underline">la franchise en cas de catastrophe naturelle</a>.</p>
+
+## Plafond de garantie : quel maximum pour chaque risque ?
 
 Le **plafond de garantie** est le montant maximal que l'assureur versera au titre d'une garantie précise. Chaque chapitre du contrat en a un. Le plafond incendie diffère du plafond dégât des eaux, qui diffère du plafond responsabilité civile, qui diffère du plafond vol.
 
@@ -48,7 +57,7 @@ Sur un contrat multirisque immeuble type standard, les plafonds courants sont le
 
 Les plafonds trop bas se paient au moment du sinistre. Un dégât des eaux généralisé sur un immeuble de 20 lots peut facilement atteindre 300 000 à 400 000 € entre les parties communes détériorées, l'assèchement, la reprise des sols et des peintures, la remise en état des équipements. Un plafond fixé à 200 000 € coupera l'indemnité à ce montant, quel que soit le coût réel.
 
-## La LCI, garde-fou global du contrat
+## LCI : quelle limite globale pour un même sinistre ?
 
 La **Limite Contractuelle d'Indemnité**, ou LCI, est un plafond global qui s'ajoute aux plafonds par garantie. Elle représente le montant maximal que l'assureur versera pour un même sinistre, tous chefs de préjudice confondus. C'est le vrai plafond au-dessus duquel rien ne dépasse.
 
@@ -60,7 +69,7 @@ Décompte : 800 000 € de dommages, franchise déduite 300 €, indemnité brut
 
 La LCI se lit toujours avec attention. Certains contrats l'expriment "par sinistre", d'autres "par année d'assurance", ce qui plafonne la totalité des indemnités versées sur l'année quel que soit le nombre de sinistres. Cette seconde formulation est plus restrictive, notamment dans les immeubles à sinistralité fréquente.
 
-## Comment négocier ces montants
+## Comment négocier la franchise et les limites du contrat ?
 
 La négociation porte principalement sur trois curseurs.
 
@@ -69,6 +78,8 @@ La négociation porte principalement sur trois curseurs.
 **Curseur plafonds par garantie**. Vérifier que le plafond dégât des eaux couvre au moins 2 500 à 3 000 € par lot. Sur un immeuble de 30 lots, cela signifie un plafond minimum de 90 000 €. En dessous, le risque de coupure existe sur les gros sinistres généralisés (rupture de canalisation en toiture, débordement de gouttière sur plusieurs niveaux). De même, le plafond vol parties communes doit être calibré sur le prix de remplacement des équipements réellement présents (portes blindées, digicodes, ascenseurs, mobilier de hall).
 
 **Curseur LCI**. Elle doit couvrir le pire scénario réaliste : sinistre total, avec perte de loyers sur 24 mois, relogement des locataires, honoraires d'expertise, démolition et reconstruction. Pour un immeuble de 12 lots à 2 200 000 € de capital, une LCI de 3 500 000 € est un plancher raisonnable, une LCI de 5 000 000 € une marge confortable. Une LCI de 1 000 000 € est presque toujours insuffisante.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/checklist-ag-renouvellement-multirisque-immeuble/" style="text-decoration:underline">préparer le renouvellement du contrat en assemblée générale</a>.</p>
 
 ## L'essentiel à retenir
 

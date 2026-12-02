@@ -7,6 +7,7 @@ import '../styles/global.css';
 
 interface Props {
   title?: string;
+  seoTitle?: string;
   description?: string;
   noindex?: boolean;
   jsonld?: object[];
@@ -24,8 +25,9 @@ const {
   publishedTime,
 } = Astro.props;
 
-const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} | ${SITE.tagline}`;
-const canonical = new URL(Astro.url.pathname, SITE.url).href.replace(/\/$/, '') || SITE.url;
+const fullTitle = Astro.props.seoTitle ?? (title ? `${title} | ${SITE.name}` : `${SITE.name} | ${SITE.tagline}`);
+// Barre finale gardée : le serveur redirige /page vers /page/, et le plan de site liste /page/.
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImageUrl = new URL(ogImage, SITE.url).href;
 
 const alwaysJsonld = [
@@ -41,7 +43,7 @@ const alwaysJsonld = [
         const label = decodeURIComponent(p)
           .replace(/-/g, ' ')
           .replace(/\b\w/g, (c) => c.toUpperCase());
-        items.push({ '@type': 'ListItem', position: i + 2, name: label, item: acc });
+        items.push({ '@type': 'ListItem', position: i + 2, name: label, item: acc + '/' });
       });
       return items;
     })(),

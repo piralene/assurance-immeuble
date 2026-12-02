@@ -23,7 +23,7 @@ parts.forEach((p, i) => {
   acc += '/' + p;
   const isLast = i === parts.length - 1;
   const label = isLast && current ? current : (labels[p] || p);
-  crumbs.push({ label, href: isLast ? undefined : acc });
+  crumbs.push({ label, href: isLast ? undefined : acc + '/' });
 });
 ---
 {path !== '/' && (

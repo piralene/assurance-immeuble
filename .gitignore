@@ -20,3 +20,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# dossiers de dépôt OVH (sortie de construction, datés)
+dist-ovh-*/
+
+# copies de sauvegarde
+*.bak

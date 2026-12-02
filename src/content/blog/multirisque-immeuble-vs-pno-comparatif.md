@@ -1,7 +1,10 @@
 ---
 title: "Multirisque immeuble vs assurance PNO : les différences en un tableau"
+seoTitle: "Multirisque immeuble ou PNO : quelles différences ?"
 description: "Multirisque immeuble et PNO couvrent deux réalités bien distinctes. Ce guide compare leurs garanties, leur obligation légale, leur souscripteur et le prix moyen."
+seoDescription: "Multirisque immeuble et PNO : souscripteur, périmètre, garanties et erreurs fréquentes, réunis dans un guide. Consultez le tableau."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Guide pratique"
 register: "information"
 faq:
@@ -15,7 +18,9 @@ faq:
 
 Devant un plateau d'assureurs, un même mot revient chez tout le monde : "j'ai déjà une assurance sur mon immeuble, pourquoi il m'en faudrait une autre ?". La réponse tient à un malentendu tenace entre deux contrats qui ne couvrent pas la même chose, ni pour les mêmes personnes. La **multirisque immeuble** est un contrat collectif souscrit au nom de la copropriété ou du monopropriétaire pour protéger le bâtiment lui-même. L'**assurance PNO**, propriétaire non occupant, est un contrat individuel que chaque copropriétaire bailleur doit souscrire pour couvrir sa responsabilité personnelle. Les deux ne s'opposent pas, ils se complètent.
 
-## Deux contrats, deux souscripteurs, deux périmètres
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> La différence tient d'abord au souscripteur et au périmètre. La multirisque immeuble est un contrat collectif, signé par le syndicat des copropriétaires ou le propriétaire unique pour le bâtiment. La PNO est un contrat individuel du copropriétaire bailleur, pour son lot loué. La première ne suffit pas à couvrir ce lot.</p></div>
+
+## Qui souscrit chaque contrat, et pour quels biens ?
 
 La confusion vient du fait que le mot "assurance" est utilisé pour deux choses très différentes. La **multirisque immeuble** est signée par une seule personne morale, le syndicat des copropriétaires ou le propriétaire unique de l'immeuble. Elle couvre le bâtiment dans son ensemble : structure, murs porteurs, toiture, parties communes, ascenseurs, chaudière collective, aménagements extérieurs (grilles, murs de clôture, canalisations enterrées). Elle couvre également la responsabilité civile du syndicat vis-à-vis des tiers, lorsque le bâtiment lui-même cause un dommage à quelqu'un ou à quelque chose.
 
@@ -38,6 +43,8 @@ Un même immeuble de dix lots peut donc parfaitement compter **onze contrats** e
 | Perte de loyers | Généralement sur la MRI (parties communes touchées) | Option PNO pour la remise en état du lot |
 | Prix indicatif annuel | 1 000 à 3 000 € pour un immeuble de 6 à 20 lots | 65 à 250 € par lot |
 
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/franchise-plafond-lci-contrat-immeuble/" style="text-decoration:underline">franchises et plafonds d'un contrat immeuble</a>.</p>
+
 ## Ce qui relève de la multirisque immeuble
 
 Le contrat multirisque immeuble couvre les grands risques matériels de l'ensemble bâti. Les garanties de socle sont **incendie et risques annexes** (combustion, explosion, chute de la foudre, choc de véhicule, fumées), **dégât des eaux** (fuites, ruptures, gel des canalisations, débordement d'égouts), **événements climatiques** (vent au-delà de 100 km/h, grêle, poids de la neige), **catastrophes naturelles et technologiques** (dès publication de l'arrêté interministériel), **vol et vandalisme dans les parties communes**, **bris de glace** des baies et vérandas collectives, **dommages électriques et bris de machine** sur les équipements collectifs comme les ascenseurs ou la chaufferie.
@@ -45,6 +52,8 @@ Le contrat multirisque immeuble couvre les grands risques matériels de l'ensemb
 À cela s'ajoutent des garanties de responsabilité : la **responsabilité civile du propriétaire d'immeuble** jusqu'à 6 millions d'euros par sinistre, la **responsabilité du syndic bénévole** jusqu'à 150 000 €, la **défense pénale et recours** pour engager les procédures nécessaires.
 
 Un poste souvent oublié : la garantie **effondrement de bâtiment** couvre jusqu'à 3 millions d'euros les dommages résultant d'un effondrement total ou partiel des fondations, de la structure porteuse, des murs ou de la toiture. Elle inclut les frais de déblais et de démolition.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/checklist-ag-renouvellement-multirisque-immeuble/" style="text-decoration:underline">la checklist d'assemblée générale pour renouveler le contrat multirisque immeuble</a>.</p>
 
 ## Ce qui relève de la PNO
 
@@ -58,7 +67,7 @@ Troisièmement, la **responsabilité du propriétaire lui-même**. Une canalisat
 
 Quatrièmement, les **biens propres du bailleur**. En location meublée ou LMNP, la cuisine équipée, l'électroménager et le mobilier fourni appartiennent au bailleur. Ni l'assurance du locataire ni la multirisque immeuble ne les couvrent : seule la PNO le fait.
 
-## Trois erreurs fréquentes
+## Multirisque et PNO : les trois erreurs à éviter
 
 **Croire que la multirisque immeuble suffit.** Un copropriétaire bailleur qui n'a que la MRI paye pour la couverture des parties communes, mais reste personnellement à découvert sur son propre lot. En cas de sinistre venant de chez lui, il paie de sa poche.
 

@@ -6,6 +6,9 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
+    updatedDate: z.coerce.date().optional(),
     pubDate: z.coerce.date(),
     category: z.string(),
     register: z.enum(['recit', 'information', 'juridique']).optional(),

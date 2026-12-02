@@ -16,15 +16,15 @@ export const SITE = {
 
 export const NAV = [
   { label: 'Accueil', href: '/' },
-  { label: 'Multirisque immeuble', href: '/multirisque-immeuble' },
-  { label: 'PNO', href: '/pno' },
-  { label: 'Garanties', href: '/garanties' },
-  { label: 'Sinistres', href: '/sinistres' },
-  { label: 'Guides', href: '/blog' },
-  { label: 'À propos', href: '/a-propos' },
+  { label: 'Multirisque immeuble', href: '/multirisque-immeuble/' },
+  { label: 'PNO', href: '/pno/' },
+  { label: 'Garanties', href: '/garanties/' },
+  { label: 'Sinistres', href: '/sinistres/' },
+  { label: 'Guides', href: '/blog/' },
+  { label: 'À propos', href: '/a-propos/' },
 ];
 
-export const QUOTE_HREF = '/demande-devis';
+export const QUOTE_HREF = '/demande-devis/';
 
 export type Solution = {
   title: string;
@@ -45,7 +45,7 @@ export const SOLUTIONS: Solution[] = [
       "Défense pénale et recours",
       "Protection juridique en option",
     ],
-    href: '/multirisque-immeuble',
+    href: '/multirisque-immeuble/',
   },
   {
     title: 'Propriétaires bailleurs (PNO)',
@@ -57,7 +57,7 @@ export const SOLUTIONS: Solution[] = [
       "Recours des voisins et des tiers",
       "Contenu propriétaire optionnel",
     ],
-    href: '/pno',
+    href: '/pno/',
   },
   {
     title: 'Monopropriétés',
@@ -69,7 +69,7 @@ export const SOLUTIONS: Solution[] = [
       "Effondrement de bâtiment",
       "Activités commerciales en rez-de-chaussée",
     ],
-    href: '/multirisque-immeuble',
+    href: '/multirisque-immeuble/',
   },
   {
     title: 'SCI et sociétés immobilières',
@@ -81,7 +81,7 @@ export const SOLUTIONS: Solution[] = [
       "Immeuble unique ou portefeuille",
       "Gestion centralisée des sinistres",
     ],
-    href: '/multirisque-immeuble',
+    href: '/multirisque-immeuble/',
   },
 ];
 

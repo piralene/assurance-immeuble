@@ -1,7 +1,10 @@
 ---
 title: "Location saisonnière type Airbnb : impact sur l'assurance PNO"
+seoTitle: "Assurance PNO et Airbnb : que change la courte durée ?"
 description: "Louer en courte durée change la nature du risque et exige une PNO adaptée. Voici pourquoi la PNO classique ne suffit pas, quels sinistres spécifiques sont couverts, et combien coûte l'option location saisonnière."
+seoDescription: "Location Airbnb : pourquoi la PNO classique ne suffit pas, quels risques identifier et quoi faire avant la première nuitée. Lisez le guide complet."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Propriétaire bailleur"
 register: "information"
 faq:
@@ -15,7 +18,9 @@ faq:
 
 Le passage de la location longue durée à la courte durée type Airbnb, Booking ou Abritel modifie profondément la nature du risque assurantiel. Ce que la PNO classique couvre pour un locataire à l'année stable ne fonctionne plus pour un flux de voyageurs qui se succèdent tous les trois jours en moyenne. Beaucoup de bailleurs découvrent cette réalité au moment d'un sinistre, quand l'assureur refuse la garantie faute d'option location saisonnière déclarée. Voici les points de vigilance et les vrais coûts.
 
-## Pourquoi la PNO standard ne convient pas
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> La PNO classique est conçue pour la location à un résident stable. Sauf mention expresse, elle ne couvre pas un logement loué en courte durée sur Airbnb, Booking ou Abritel. Il faut alors ajouter une option location saisonnière ou changer de contrat, et déclarer l'activité à l'assureur avant la première nuitée.</p></div>
+
+## Pourquoi la PNO classique ne couvre-t-elle pas Airbnb ?
 
 La PNO propriétaire non occupant a été conçue pour couvrir un bailleur qui loue son logement à un locataire résidentiel dans le cadre de la loi de 1989. Le locataire est stable, connu, il souscrit sa propre assurance habitation, il occupe le logement en permanence, et la responsabilité civile du bailleur intervient de façon subsidiaire.
 
@@ -84,7 +89,7 @@ Le tableau ci-dessous donne une fourchette indicative pour un appartement T2 de 
 
 La majoration est plus forte dans les zones touristiques à forte pression locative et dans les villes ayant durci leur réglementation. Elle est également plus élevée pour les logements en rez-de-chaussée ou avec accès direct sur la rue, réputés plus exposés aux intrusions.
 
-## Trois recommandations avant de basculer en courte durée
+## Que faire avant de louer en courte durée ?
 
 Premièrement, **déclarer l'activité à l'assureur** avant la première nuitée. Ne jamais attendre un sinistre pour découvrir que le contrat ne couvre pas. Un simple courriel avec accusé de réception vaut preuve, doublé d'un avenant écrit sur le contrat.
 

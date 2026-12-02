@@ -11,5 +11,8 @@
   "dependencies": {
     "astro": "^5.6.0",
     "@astrojs/sitemap": "^3.3.0"
+  },
+  "overrides": {
+    "rollup": "4.69.2"
   }
 }

@@ -1,7 +1,10 @@
 ---
 title: "Article 9-1 de la loi de 1965 : décryptage de l'obligation d'assurance en copropriété"
+seoTitle: "Article 9-1 loi de 1965 : assurance copropriété obligatoire"
 description: "L'article 9-1 de la loi de 1965 fonde l'obligation d'assurance en copropriété. Analyse ligne à ligne du texte, portée réelle et jurisprudence."
+seoDescription: "Article 9-1 de la loi de 1965 : ce que l'assurance de copropriété impose au syndicat et à chaque copropriétaire, cas particuliers compris. Lisez l'analyse."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Juridique"
 register: "juridique"
 faq:
@@ -19,7 +22,9 @@ Comment interpréter la notion de « responsabilité civile dont il doit répond
 
 Voici une analyse ligne par ligne du texte, avec ses conséquences pratiques et les principales lectures que la jurisprudence en donne aujourd'hui.
 
-## Le texte exact et sa genèse
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> L'article 9-1 de la loi du 10 juillet 1965, dans sa rédaction issue de la loi ALUR du 24 mars 2014, pose une double obligation d'assurance en copropriété. Chaque copropriétaire doit s'assurer contre les risques de responsabilité civile dont il doit répondre. Le syndicat des copropriétaires doit lui aussi assurer sa responsabilité civile.</p></div>
+
+## Que dit exactement l'article 9-1 ?
 
 L'article 9-1, dans sa rédaction issue de la loi n° 2014-366 du 24 mars 2014, dispose : « Chaque copropriétaire est tenu de s'assurer contre les risques de responsabilité civile dont il doit répondre en sa qualité soit de copropriétaire occupant, soit de copropriétaire non occupant. Le syndicat des copropriétaires est tenu de s'assurer contre les risques de responsabilité civile dont il doit répondre. »
 
@@ -29,7 +34,9 @@ La loi ALUR a comblé ce vide en imposant les **deux volets** dans un article un
 
 Cette généralité a un revers : chaque terme du texte doit être interprété à la lumière du droit commun et de la jurisprudence.
 
-## L'obligation du syndicat des copropriétaires
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/assurance-immeuble-obligatoire-loi-alur/" style="text-decoration:underline">ce que dit la loi ALUR sur l'assurance immeuble</a>.</p>
+
+## Quelle assurance pour le syndicat des copropriétaires ?
 
 La seconde phrase de l'article vise le syndicat. C'est la partie la plus simple à interpréter, car le syndicat est une personne morale bien identifiée qui exerce des responsabilités clairement définies dans la loi de 1965.
 
@@ -39,7 +46,7 @@ Le contrat multirisque immeuble de référence répond à cette obligation en in
 
 Le syndic, en tant que représentant légal du syndicat, est responsable de la souscription et du maintien de ce contrat. Un défaut sur ce point engage sa propre responsabilité professionnelle.
 
-## L'obligation individuelle du copropriétaire
+## Chaque copropriétaire doit-il s'assurer ?
 
 La première phrase du texte est plus délicate à lire. Elle vise « chaque copropriétaire », dans sa qualité d'occupant ou de non-occupant.
 
@@ -49,7 +56,9 @@ La distinction **occupant / non-occupant** structure les contrats. Le coproprié
 
 Le texte ne dit rien du **niveau de couverture** exigé. Aucun plafond minimum n'est imposé. Un contrat de RC basique, aussi modeste soit-il, suffit théoriquement à respecter l'obligation. La qualité effective de la protection dépend donc du choix du copropriétaire, ce qui rend d'autant plus important le rôle d'information du syndic.
 
-## Les cas particuliers : SCI, usufruit, indivision
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/assurance-pno-obligatoire-loi-alur/" style="text-decoration:underline">l'assurance PNO depuis la loi ALUR</a>.</p>
+
+## SCI, usufruit, indivision : qui doit s'assurer ?
 
 La notion de « copropriétaire » au sens de l'article 9-1 recouvre plusieurs situations juridiques qu'il faut savoir démêler.
 

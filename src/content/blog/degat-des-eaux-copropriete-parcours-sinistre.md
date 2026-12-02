@@ -1,7 +1,10 @@
 ---
 title: "Dégât des eaux en copropriété : le parcours d'un sinistre bien géré"
+seoTitle: "Dégât des eaux en copropriété : les étapes du sinistre"
 description: "Récit détaillé d'un dégât des eaux dans une copropriété parisienne, du plafond qui coule jusqu'à l'indemnisation. Les six étapes qui font qu'un sinistre se règle en trois semaines."
+seoDescription: "Dégât des eaux en copropriété : urgences, constat amiable, convention IRSI, expertise et règlement, à travers un récit détaillé. Suivez chaque étape."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Sinistres"
 register: "recit"
 faq:
@@ -15,7 +18,9 @@ faq:
 
 Mardi 3 mars, 21h12. Mme Dupont, copropriétaire au troisième étage d'un immeuble haussmannien du 15e arrondissement, entend un bruit sourd depuis son salon. Elle lève la tête. Une auréole brune s'étale sur le plafond en corniche, juste au-dessus du canapé. Une goutte tombe. Puis une deuxième, plus rapidement. En quelques minutes, un filet d'eau continu descend le long du mur. Elle attrape une bassine, un torchon, et compose de mémoire le numéro de M. Karim, syndic bénévole de la copropriété depuis six ans. Ce qui suit va se dérouler sur trois semaines et se terminer par un chèque de 4 380 €, cuisine repeinte, parquet remis en état. Voici comment.
 
-## H+0 : les mesures d'urgence
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> Face à un dégât des eaux en copropriété, agissez sans attendre : coupez par précaution l'eau et l'électricité de la zone, photographiez les dégâts et signez un constat amiable avec le voisin concerné. Chaque partie déclare de son côté à son assureur. Viennent ensuite l'expertise, l'accord amiable et le règlement.</p></div>
+
+## Dès la découverte de la fuite : les mesures d'urgence
 
 M. Karim monte au quatrième dans les dix minutes. Il sonne chez M. Petit, jeune actif qui vient d'emménager six mois plus tôt. Personne. Il redescend chez Mme Dupont, prend une photo du plafond dégoulinant, coupe le compteur d'eau général de l'immeuble au sous-sol pour être sûr, et remonte tambouriner à la porte du quatrième. M. Petit finit par ouvrir. Il rentrait à peine du travail et n'avait rien remarqué : sa cuisine est inondée, un flexible de lave-vaisselle a lâché et l'eau coule depuis probablement deux heures.
 
@@ -31,11 +36,15 @@ Mme Dupont appelle son assureur habitation dans la matinée. Elle a cinq jours o
 
 Trois déclarations parallèles. Cela pourrait devenir un labyrinthe. La convention IRSI va tout simplifier.
 
-## H+72 : la convention IRSI entre en scène
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/sinistre-non-declare-decheance-garantie/" style="text-decoration:underline">les suites d'une déclaration tardive</a>.</p>
+
+## Trois jours après : pourquoi la convention IRSI s'applique-t-elle ?
 
 Le vendredi, Mme Dupont reçoit un appel de son assureur. La conseillère lui explique posément que, le sinistre étant estimé à moins de 5 000 € HT, la convention IRSI s'applique. En clair : un seul assureur, appelé gestionnaire, va prendre toute l'affaire en charge. Comme le sinistre survient chez Mme Dupont (le lot où le dommage se manifeste), c'est l'assureur habitation de Mme Dupont qui devient gestionnaire. Il va missionner l'expert, indemniser Mme Dupont, puis se retourner ensuite contre l'assureur de M. Petit pour se faire rembourser.
 
 Mme Dupont n'a plus qu'un seul interlocuteur. Elle ne courra pas derrière trois compagnies. C'est exactement ce que la convention IRSI, en vigueur depuis juin 2018, cherche à obtenir : diviser par trois les délais de règlement et éviter aux victimes le ping-pong entre assureurs.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/convention-irsi-degats-eaux-copropriete/" style="text-decoration:underline">le fonctionnement de la convention IRSI</a>.</p>
 
 ## H+10 jours : l'expertise
 

@@ -1,7 +1,10 @@
 ---
-title: "Immeuble en monument historique : obligations d'assurance et de conservation"
+title: "Assurance d'un immeuble monument historique : obligations et conservation"
+seoTitle: "Assurance monument historique : obligations de l'immeuble"
 description: "Classé ou inscrit, un immeuble monument historique impose des règles d'assurance particulières. Indemnisation majorée, obligations de conservation, coûts, mode d'emploi."
+seoDescription: "Assurance d'un monument historique classé ou inscrit : évaluation du sinistre, travaux, entretien et coût. Faites le point avant de demander votre devis."
 pubDate: 2026-08-01
+updatedDate: 2026-11-28
 category: "Juridique"
 register: "information"
 faq:
@@ -11,11 +14,15 @@ faq:
     a: "Il l'est presque toujours. La reconstruction à l'identique d'un bâtiment classé ou inscrit peut coûter deux à trois fois le prix d'une construction neuve équivalente. La majoration de 30 à 50 % de la prime couvre en réalité un risque d'indemnisation bien supérieur à la moyenne, calculé sur la base d'un rapport d'expert et d'un devis d'entreprise qualifiée."
   - q: "Que se passe-t-il si le propriétaire ne respecte pas ses obligations d'entretien ?"
     a: "Le non-respect des obligations de conservation peut entraîner la déchéance de la garantie assurance en cas de sinistre, si l'assureur démontre le lien entre le manquement et le dommage. Au-delà, le ministère de la culture peut engager une procédure de travaux d'office, aux frais du propriétaire, voire l'expropriation en cas de péril patrimonial avéré."
+  - q: "Quelles garanties retrouve-t-on dans la multirisque d'un monument historique ?"
+    a: "Le contrat conserve les mêmes chapitres qu'une multirisque immeuble standard : incendie, dégât des eaux, événements climatiques, catastrophes naturelles, vol et responsabilité civile. Ce qui diffère fondamentalement, c'est la façon d'évaluer le sinistre et le plafond d'indemnisation. Ces deux points sont donc à examiner avec attention dans la proposition."
 ---
 
 Un immeuble classé ou inscrit au titre des monuments historiques n'est pas un immeuble comme les autres, et son contrat d'assurance ne peut pas l'être non plus. Le régime issu de la loi du 31 décembre 1913 impose au propriétaire des obligations lourdes en matière de conservation, d'autorisation de travaux et de contrôle par l'Architecte des Bâtiments de France. Ces obligations ont un prolongement direct sur la police d'assurance : indemnisation majorée, valeur de reconstruction à dire d'expert, dommages-ouvrage obligatoire pour les travaux, clauses de déchéance en cas de manquement. Ce guide fait le point sur ce qui change concrètement dans un contrat multirisque immeuble pour un monument historique.
 
-## Statut classé, inscrit : ce qui les distingue
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> L'assurance d'un immeuble monument historique, classé ou inscrit, conserve les grands chapitres d'une multirisque immeuble. La différence porte surtout sur l'évaluation du sinistre et le plafond d'indemnisation, car les éléments patrimoniaux ne se comparent pas à une construction neuve. Les contrats spécifiques comportent presque toujours des clauses de déchéance liées aux obligations réglementaires.</p></div>
+
+## Immeuble classé ou inscrit : quelle différence ?
 
 La loi du 31 décembre 1913, aujourd'hui codifiée aux articles L621-1 et suivants du code du patrimoine, distingue deux niveaux de protection. Le **classement** est la protection la plus forte. Il concerne les immeubles dont la conservation présente, au point de vue de l'histoire ou de l'art, un intérêt public. Toute modification est soumise à l'autorisation préalable du ministère de la culture. L'**inscription** est un régime intermédiaire, pour les immeubles présentant un intérêt suffisant pour rendre désirable leur préservation. La modification est soumise à une déclaration préalable au préfet, quatre mois avant les travaux.
 
@@ -23,9 +30,11 @@ Dans les deux cas, l'**Architecte des Bâtiments de France** (ABF) joue un rôle
 
 Cet encadrement administratif se traduit en assurance par une **exigence documentaire renforcée**. L'assureur demande, avant émission du contrat, la copie de l'arrêté de classement ou d'inscription, un état sanitaire récent du bâtiment, l'attestation de suivi par l'ABF et, souvent, un rapport d'expert sur la valeur de reconstruction à l'identique.
 
-## Ce qui change dans la multirisque immeuble
+## Qu'est-ce qui change dans l'assurance d'un monument historique ?
 
 Le contrat multirisque pour un monument historique conserve les mêmes chapitres qu'un contrat standard, incendie, dégât des eaux, événements climatiques, catastrophes naturelles, vol, RC. C'est le **mode d'évaluation du sinistre** et le **plafond d'indemnisation** qui diffèrent fondamentalement.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/valeur-neuf-valeur-usage-indemnisation-immeuble/" style="text-decoration:underline">valeur à neuf, valeur d'usage : quelle indemnisation pour le bâti</a>.</p>
 
 ### Valeur de reconstruction à dire d'expert
 
@@ -45,7 +54,7 @@ Les articles L242-1 et L242-2 du code des assurances imposent la souscription d'
 
 Sans dommages-ouvrage valide, tout sinistre survenant dans les dix ans suivant la réception ne pourrait être indemnisé que par action en justice, avec un délai de plusieurs années.
 
-## Les obligations de conservation, une condition de la garantie
+## Entretien et conservation : quel effet sur la garantie ?
 
 Le contrat multirisque monument historique comporte presque toujours des **clauses de déchéance** en cas de manquement aux obligations réglementaires. Trois séries d'obligations sont particulièrement scrutées.
 
@@ -54,6 +63,8 @@ Le contrat multirisque monument historique comporte presque toujours des **claus
 **L'autorisation préalable pour tout travaux.** Un chantier engagé sans l'accord de l'ABF ou sans déclaration préalable expose non seulement à des sanctions pénales, mais également à la déchéance de la garantie assurance. La clause type prévoit que "les dommages consécutifs à des travaux entrepris en violation des obligations du régime des monuments historiques ne sont pas garantis."
 
 **Les mesures de prévention imposées.** Certains monuments présentent des risques spécifiques : incendie sur une charpente ancienne, effondrement de voûtes anciennes, vandalisme sur éléments extérieurs. L'assureur peut imposer, en clause particulière, l'installation d'une détection incendie, d'un système d'extinction automatique, d'une télésurveillance ou d'un renforcement structurel. Le défaut d'exécution de ces mesures est une cause classique de déchéance.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/article-9-1-loi-1965-obligation-assurance-copropriete/" style="text-decoration:underline">l'obligation d'assurance en copropriété</a>.</p>
 
 ## Coût moyen d'une multirisque immeuble pour un monument historique
 

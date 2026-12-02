@@ -1,0 +1,71 @@
+# ============================================================
+#  Assurance Immeuble — configuration Apache (hébergement OVH)
+#  Site statique Astro. Déposer le contenu de dist-ovh-*/ dans le dossier www/.
+#  Ce fichier doit se trouver à la racine de www/.
+#  Traduit de netlify.toml le 2026-10-29. Cibles de redirection ABSOLUES :
+#  le serveur OVH ajoute « :443 » aux cibles relatives (mesuré le 23/10/2026).
+# ============================================================
+
+RewriteEngine On
+
+# --- 1. Domaine canonique : forcer HTTPS et non-www ---
+# (le site déclare https://assurance-immeuble.fr comme URL de référence)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.assurance-immeuble\.fr$ [NC]
+RewriteRule ^ https://assurance-immeuble.fr%{REQUEST_URI} [L,R=301]
+
+# --- 1 bis. Barre finale et index.html, cibles absolues ---
+# Sans cette règle, Apache complète lui-même /pno en /pno/ et OVH y ajoute « :443 » (mesuré le 30/10/2026).
+RewriteCond %{REQUEST_URI} !/$
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^(.*)$ https://assurance-immeuble.fr/$1/ [L,R=301]
+# Une seule adresse par page : /index.html et /dossier/index.html renvoient vers le dossier.
+RewriteCond %{THE_REQUEST} \s/(.*/)?index\.html[\s?]
+RewriteRule ^(.*/)?index\.html$ https://assurance-immeuble.fr/$1 [L,R=301]
+
+# --- 2. Page 404 personnalisée ---
+ErrorDocument 404 /404.html
+
+# --- 3. Redirections 301 (reprise de netlify.toml) ---
+# Adresse de sitemap par défaut : Astro produit sitemap-index.xml
+Redirect 301 /sitemap.xml https://assurance-immeuble.fr/sitemap-index.xml
+# La règle Netlify « assurance-immeuble.netlify.app/* -> assurance-immeuble.fr » n'a pas de sens
+# ici : elle concernait l'adresse provisoire Netlify, qui n'est plus servie par ce serveur.
+
+# --- 4. Pas d'indexation du dossier /forms/ (reprise de l'en-tête Netlify) ---
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} =~ m#^/forms/#">
+    Header set X-Robots-Tag "noindex"
+  </If>
+</IfModule>
+
+# --- 5. Compression gzip ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml application/xml application/rss+xml
+</IfModule>
+
+# --- 6. Cache navigateur ---
+<IfModule mod_expires.c>
+  ExpiresActive On
+  # Le HTML est revalidé à chaque visite (le contenu peut évoluer)
+  ExpiresByType text/html "access plus 0 seconds"
+  # Les fichiers versionnés par Astro (_astro/) peuvent être mis en cache longtemps
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/gif "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType application/xml "access plus 1 day"
+</IfModule>
+
+# --- 7. En-têtes de sécurité de base ---
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# --- 8. Empêcher le listing des dossiers ---
+Options -Indexes

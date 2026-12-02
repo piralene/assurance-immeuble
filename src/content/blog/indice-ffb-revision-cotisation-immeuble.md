@@ -1,7 +1,10 @@
 ---
 title: "Indice FFB et révision annuelle : pourquoi votre cotisation change"
+seoTitle: "Indice FFB : pourquoi votre assurance immeuble augmente"
 description: "L'indice FFB fait varier automatiquement le capital assuré et la cotisation de tout contrat multirisque immeuble type. Comprendre son mécanisme, vérifier son application, réagir en cas de hausse excessive."
+seoDescription: "Indice FFB et assurance immeuble : mécanisme d'indexation, vérifications sur l'avis d'échéance et réaction à une forte hausse. Contrôlez votre avis."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Guide pratique"
 register: "information"
 faq:
@@ -15,7 +18,9 @@ faq:
 
 Chaque année, à l'échéance du contrat, l'avis de cotisation arrive avec une augmentation qui interpelle. Ni le bâtiment, ni les garanties, ni l'assureur n'ont changé, mais la prime grimpe de 2, 4 ou parfois 6% d'une année sur l'autre. La cause tient dans un petit acronyme qui figure au verso de l'avis : **l'indice FFB**. Ce mécanisme d'indexation, écrit dans toutes les conditions générales, révise automatiquement le capital assuré et la cotisation en fonction de l'évolution des coûts du bâtiment. Comprendre son fonctionnement permet de vérifier son application, d'anticiper les hausses et de savoir quand une révision devient excessive.
 
-## Qu'est-ce que l'indice FFB
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> L'indice FFB, publié chaque trimestre par la Fédération Française du Bâtiment, mesure l'évolution du coût de construction. La clause d'indexation d'un contrat multirisque immeuble joue à chaque échéance annuelle. Le capital assuré et la cotisation peuvent alors évoluer, même si le bâtiment, les garanties et l'assureur restent les mêmes.</p></div>
+
+## Qu'est-ce que l'indice FFB ?
 
 L'**indice FFB** est publié chaque trimestre par la Fédération Française du Bâtiment. Il mesure l'évolution du coût de construction d'un immeuble type d'habitation collective, calculé sur un panier représentatif de matériaux, de main-d'œuvre et de frais généraux. Il sert de référence à l'ensemble du secteur de l'assurance dommages pour indexer les capitaux assurés et les cotisations sur les contrats multirisque immeuble type et multirisque habitation.
 
@@ -43,7 +48,9 @@ Prenons un contrat souscrit en 2020 avec indice FFB de départ à 1 075, cotisat
 
 Ce chiffre correspond à une hausse moyenne de 1,85% par an, ce qui reflète assez fidèlement l'inflation modérée du bâtiment sur la période, hors épisode 2022 particulièrement violent.
 
-## Comment vérifier l'application de l'indice
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/prix-assurance-immeuble-2026-bareme/" style="text-decoration:underline">combien coûte une assurance immeuble en 2026, barème par lot et par surface</a>.</p>
+
+## Comment vérifier le calcul sur votre avis d'échéance ?
 
 Trois vérifications suffisent à contrôler qu'une révision n'a pas dérivé.
 
@@ -65,7 +72,9 @@ Toute hausse dépassant 5 à 6% en dehors des périodes exceptionnelles mérite 
 
 **Résilier à échéance**. Le contrat multirisque immeuble type peut être résilié chaque année à l'échéance principale, avec un préavis de deux mois selon le contrat, ou plus court dans certains cas (loi Chatel, loi Hamon selon la nature du souscripteur). La loi Hamon ne s'applique cependant pas aux contrats souscrits par une personne morale comme un syndicat de copropriétaires : le régime classique du préavis contractuel s'applique.
 
-## Pourquoi ne pas renoncer à l'indexation
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/changer-assurance-immeuble-loi-chatel-hamon/" style="text-decoration:underline">changer d'assurance immeuble</a>.</p>
+
+## Faut-il renoncer à l'indexation ?
 
 Refuser l'indexation annuelle semble économique à court terme. En pratique, c'est un mauvais calcul. Sans révision, le capital assuré reste figé à sa valeur d'origine, alors que le coût réel de reconstruction augmente d'année en année.
 

@@ -1,7 +1,10 @@
 ---
 title: "Convention IRSI : comprendre le régime des sinistres jusqu'à 5 000 € en copropriété"
+seoTitle: "Convention IRSI : dégât des eaux en copropriété"
 description: "Depuis juin 2018, la convention IRSI simplifie la gestion des dégâts des eaux et incendies en copropriété jusqu'à 5 000 € HT. Un seul assureur gestionnaire, un seul expert, un règlement accéléré. Décryptage."
+seoDescription: "Convention IRSI en copropriété : sinistres concernés, assureur gestionnaire, délais, exclusions et démarches pour l'assuré. Consultez les cas types."
 pubDate: 2026-08-01
+updatedDate: 2026-11-29
 category: "Sinistres"
 register: "information"
 faq:
@@ -15,7 +18,9 @@ faq:
 
 Jusqu'en 2018, un dégât des eaux en copropriété pouvait mobiliser trois, quatre, parfois cinq assureurs différents. Chacun envoyait son expert, chacun contestait les évaluations des autres, et l'assuré victime attendait souvent plusieurs mois son indemnisation. La convention IRSI, entrée en vigueur le 1er juin 2018, a mis fin à cette lenteur pour les sinistres les plus courants. Un seul assureur gestionnaire, une seule expertise, un règlement accéléré : le mécanisme concerne aujourd'hui la très grande majorité des dégâts des eaux et des incendies en immeuble collectif. Voici ce qu'il faut savoir pour comprendre à quoi il s'applique et comment il change la vie d'un copropriétaire sinistré.
 
-## De CIDE-COP à IRSI : la genèse
+<div class="reponse-directe" style="border-left:4px solid currentColor;padding:.8em 1em;margin:0 0 1.5em"><p style="margin:0"><strong>La réponse en bref :</strong> La convention IRSI, en vigueur depuis le 1er juin 2018, organise entre assureurs le traitement des dégâts des eaux et des incendies en copropriété jusqu'à 5 000 € HT. Un seul assureur, dit gestionnaire, pilote le dossier du diagnostic à l'indemnisation. Au-delà de ce seuil, le régime classique reprend.</p></div>
+
+## Qu'est-ce que la convention IRSI a remplacé ?
 
 Avant 2018, deux conventions coexistaient. La CIDRE (Convention d'Indemnisation Directe et de Renonciation à Recours) traitait les dégâts des eaux entre assurés en direct, sans passer par la copropriété. La CIDE-COP (Convention d'Indemnisation Dégâts des Eaux dans les Copropriétés) organisait spécifiquement les sinistres impliquant la copropriété. Les deux textes se chevauchaient, les seuils différaient, les praticiens s'y perdaient.
 
@@ -33,7 +38,7 @@ Le sinistre doit également survenir dans un **immeuble collectif** régi par le
 
 Enfin, l'IRSI concerne aussi bien les **parties privatives** que les **parties communes**, à condition que les seuils et les conditions ci-dessus soient réunis.
 
-## Le mécanisme : l'assureur gestionnaire unique
+## Quel assureur gère le sinistre ?
 
 C'est le cœur de la convention. Dès qu'un sinistre entre dans le champ IRSI, un seul assureur est désigné pour tout gérer, du diagnostic à l'indemnisation. Cet assureur, appelé **gestionnaire**, est celui du lot où le sinistre est matériellement constaté. En d'autres termes, l'assureur du logement endommagé, pas celui d'où provient la fuite.
 
@@ -53,7 +58,7 @@ Semaine 4 : accord amiable signé par la victime, versement de l'indemnité dans
 
 Compter donc **trois à cinq semaines** entre le sinistre et le virement. Un vrai gain, particulièrement précieux quand le logement doit être remis en état rapidement pour être réoccupé.
 
-## Les cas où IRSI ne joue pas
+## Dans quels cas la convention IRSI ne s'applique-t-elle pas ?
 
 Trois situations principales excluent l'application de la convention.
 
@@ -82,6 +87,10 @@ Trois situations principales excluent l'application de la convention.
 Rien de très différent d'un sinistre classique, en pratique. Déclarer sous cinq jours ouvrés à son propre assureur, décrire les faits, fournir photos et éventuellement constat amiable, se rendre disponible pour l'expertise. Le reste de la mécanique IRSI se déroule en coulisses.
 
 Un seul point de vigilance : la victime doit s'adresser à **son propre assureur** en premier lieu, même si la fuite vient de chez le voisin. C'est son assureur qui saura si le sinistre entre dans le champ IRSI et qui, le cas échéant, deviendra gestionnaire ou identifiera le gestionnaire compétent.
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/degat-des-eaux-copropriete-parcours-sinistre/" style="text-decoration:underline">le parcours d'un dégât des eaux en copropriété</a>.</p>
+
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/sinistre-non-declare-decheance-garantie/" style="text-decoration:underline">une déclaration tardive et ses suites</a>.</p>
 
 ## L'essentiel à retenir
 
