@@ -1,5 +1,20 @@
 # Retour d'assurance-immeuble.fr sur OVH 100 Mo (sortie de Netlify)
 
+> **Déposé le 2026-12-03** (dossier `dist-ovh-2026-12-02/`, 59 fichiers). Vérifié en ligne : nouvel
+> article à 200, plan de site à 49 adresses, pages de l'autre circuit toujours servies.
+> Deux points appris pendant ce dépôt.
+> **Le FTP ne passe plus depuis la machine de Fred** : le port 21 et l'identification fonctionnent,
+> mais le canal de données passif expire (`ETIMEDOUT` sur les ports hauts de 5.135.42.164). Deux
+> essais, zéro fichier envoyé, rien d'abîmé. Le port 22 étant ouvert, l'entrée du site dans
+> `outils/depot-ovh/sites.json` est passée en `sftp` vers `ssh.cluster014.hosting.ovh.net`, empreinte
+> notée, et le dépôt a réussi. Les autres sites encore en `protocole: "ftp"` risquent le même blocage.
+> **Le site reçoit des pages de deux circuits.** Dix adresses servies en ligne n'existent pas dans les
+> sources Astro : `/guides-pratiques/` et neuf articles déposés depuis
+> `outils/ALLIANZ/pages à publier/assurance-immeuble.fr/`. Le plan de site produit par Astro ne les
+> connaît pas. Celui qui a été déposé est donc fusionné à la main : 39 adresses d'Astro plus ces 10.
+> Une prochaine construction régénérera un plan de site à 40 adresses et refera la perte. Correctif
+> durable : faire entrer ces dix pages dans les sources Astro.
+
 > **Mise à jour du 2026-12-02 : déposer `dist-ovh-2026-12-02/`, pas les dossiers plus anciens.**
 > Nouvelle construction faite ce jour depuis les sources à jour : 43 pages (42 pages avec adresse
 > plus la page 404), 59 fichiers, 1,9 Mo. Nouveauté : l'article

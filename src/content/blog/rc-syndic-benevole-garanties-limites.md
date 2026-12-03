@@ -42,7 +42,7 @@ Les principaux risques encourus par un syndic bénévole sont les suivants.
 
 **Les défauts de gestion des sinistres** : ne pas déclarer un dégât des eaux dans les cinq jours, ne pas relancer l'assureur, laisser prescrire une action. Ces manquements peuvent priver la copropriété d'une indemnisation à laquelle elle avait droit.
 
-<p class="a-lire-aussi">À lire aussi : <a href="/blog/responsabilite-civile-syndic-benevole-risques-encourus/" style="text-decoration:underline">le régime de responsabilité du syndic bénévole et les sept risques encourus</a>.</p>
+<p class="a-lire-aussi">À lire aussi : <a href="/blog/role-du-syndic-de-copropriete-missions-et-limites/" style="text-decoration:underline">les missions et les limites du syndic de copropriété</a>, et <a href="/blog/responsabilite-civile-syndic-benevole-risques-encourus/" style="text-decoration:underline">le régime de responsabilité du syndic bénévole et les sept risques encourus</a>.</p>
 
 ## Ce que couvre la garantie RC syndic bénévole
 
